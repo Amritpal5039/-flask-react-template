@@ -22,6 +22,10 @@ export const Login: React.FC = () => {
 
   return (
     <AuthenticationPageLayout>
+      <p>
+        Hi my name is amritpal singh i have made changes in the login page
+        according to your instructions
+      </p>
       <AuthenticationFormLayout>
         <VerticalStackLayout>
           <H2>Log In</H2>
